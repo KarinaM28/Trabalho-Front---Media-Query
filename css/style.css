@@ -1,0 +1,472 @@
+/* =========================
+   PALETA DE CORES
+   vinho: #9f5c69
+   rosa: #d9b1a8
+   rosa-claro: #f4e7e1
+   creme: #f8f3ef
+   azul: #5f738d
+   azul-escuro: #394a6d
+   dourado: #c9ab6d
+   texto: #3f2f2f
+   branco: #ffffff
+========================= */
+
+/* RESET */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body {
+  background-color: #f8f3ef;
+  color: #3f2f2f;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+h1, h2, h3, h4, h5 {
+  color: #9f5c69;
+  font-weight: bold;
+}
+
+section {
+  scroll-margin-top: 90px;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  background-color: #f8f3ef;
+  border-bottom: 2px solid #394a6d;
+  padding: 12px 0;
+}
+
+.nav-container{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:#9f5c69;
+  font-size:1.2rem;
+  font-weight:700;
+  text-decoration:none;
+}
+
+.logo img {
+  width:200px;
+  height:auto;
+  display:block;
+  object-fit:contain;
+}
+
+.logo span {
+  color:#9f5c69;
+}
+
+.menu{
+  list-style:none;
+  display:flex;
+  gap:25px;
+}
+
+.menu a{
+  color:#3f2f2f;
+  font-weight:600;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.menu a:hover{
+  color:#9f5c69;
+}
+
+/* =========================
+   BANNER
+========================= */
+
+.banner {
+  background-color:#f4e7e1;
+  text-align:center;
+}
+
+.banner img {
+  width:100%;
+  height:500px;
+  display:block;
+  margin:0 auto;
+  border-bottom:4px solid #9f5c69;
+}
+
+/* =========================
+   TITULOS DAS SEÇÕES
+========================= */
+
+section h2 {
+  font-size:2rem;
+  margin-bottom:2rem;
+  position:relative;
+  text-align:center;
+}
+
+section h2::after {
+  content:"";
+  display:block;
+  width:90px;
+  height:3px;
+  background-color:#394a6d;
+  margin:10px auto 0;
+  border-radius:999px;
+}
+
+/* =========================
+   GRIDS
+========================= */
+
+.livros-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.depoimentos-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.footer-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card {
+  border:none;
+  border-radius:16px;
+  overflow:hidden;
+  background-color:#ffffff;
+  transition:transform 0.3s ease, box-shadow 0.3s ease;
+  display:flex;
+  flex-direction:column;
+}
+
+.card:hover {
+  transform:translateY(-8px);
+  box-shadow:0 12px 28px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+  width:100%;
+  height:320px;
+  object-fit:contain;
+  background-color:#f8f3ef;
+  padding:12px;
+}
+
+.card-body {
+  padding:1.2rem;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+
+.card-title {
+  color:#9f5c69;
+  font-size:1.25rem;
+  margin-bottom:0.8rem;
+}
+
+.card-text {
+  color:#5a4a4a;
+  font-size:0.97rem;
+  line-height:1.5;
+}
+
+.preco {
+  color:#394a6d;
+  font-size:1.1rem;
+  font-weight:bold;
+  margin-bottom:1rem;
+}
+
+/* =========================
+   BOTÕES
+========================= */
+
+.btn{
+  display:inline-block;
+  text-decoration:none;
+  background-color:#9f5c69;
+  color:#ffffff;
+  border:none;
+  border-radius:10px;
+  font-weight:600;
+  padding:10px 16px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background-color:#394a6d;
+  transform:scale(1.03);
+}
+
+.btn-secundario{
+  display:inline-block;
+  text-decoration:none;
+  border:2px solid #9f5c69;
+  color:#9f5c69;
+  font-weight:600;
+  border-radius:10px;
+  padding:10px 16px;
+  background:transparent;
+}
+
+.btn-secundario:hover{
+  background-color:#9f5c69;
+  color:#ffffff;
+}
+
+/* =========================
+   DEPOIMENTOS
+========================= */
+
+.depoimentos {
+  background-color:#f4e7e1;
+}
+
+.depoimentos .card {
+  background-color:#ffffff;
+  border-left:5px solid #9f5c69;
+}
+
+.depoimentos .card-title {
+  color:#394a6d;
+}
+
+.depoimentos .card-text {
+  font-style:italic;
+}
+
+.card-footer {
+  font-size:1.2rem;
+  letter-spacing:2px;
+  padding:15px;
+}
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer {
+  background-color:#9f5c69;
+  color:#ffffff;
+  margin-top:0;
+  padding:40px 0;
+}
+
+footer h5 {
+  color:#ffffff;
+  margin-bottom:1rem;
+}
+
+footer p {
+  margin-bottom:0.5rem;
+}
+
+footer hr {
+  opacity:0.3;
+  margin:20px 0;
+}
+
+.copyright{
+  text-align:center;
+}
+
+/* =========================
+   PÁGINA DO LIVRO
+========================= */
+
+.livro-detalhe {
+  background-color:#f8f3ef;
+  padding:50px 0;
+}
+
+.detalhe-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+
+.imagem-livro{
+  text-align:center;
+}
+
+.detalhe-img {
+  max-height:520px;
+  width:100%;
+  object-fit:contain;
+  background-color:#ffffff;
+  border-radius:16px;
+  padding:20px;
+}
+
+.livro-detalhe h1 {
+  color:#9f5c69;
+  font-size:2.3rem;
+  font-weight:bold;
+}
+
+.autor {
+  color:#5a4a4a;
+  font-size:1.05rem;
+  margin-bottom:10px;
+}
+
+.preco-detalhe {
+  color:#394a6d;
+  font-size:1.8rem;
+  font-weight:bold;
+  margin-bottom:15px;
+}
+
+.descricao-detalhe {
+  color:#4f3f3f;
+  font-size:1rem;
+  line-height:1.8;
+  margin-bottom:1rem;
+}
+
+.lista-detalhes {
+  list-style:none;
+  padding:0;
+  margin-top:1.5rem;
+}
+
+.lista-detalhes li {
+  background-color:#f4e7e1;
+  padding:10px 14px;
+  border-radius:10px;
+  margin-bottom:10px;
+  color:#3f2f2f;
+}
+
+.botoes{
+  margin-top:25px;
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 992px){
+
+  .banner img{
+    height:320px;
+  }
+
+  .card-img-top{
+    height:280px;
+  }
+
+  .livros-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .depoimentos-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .detalhe-grid{
+    grid-template-columns:1fr;
+  }
+
+  .footer-grid{
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+}
+
+@media (max-width: 768px){
+
+  .nav-container{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  .menu{
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+  }
+
+  .banner img{
+    height:220px;
+  }
+
+  section h2{
+    font-size:1.6rem;
+  }
+
+  .livros-grid{
+    grid-template-columns:1fr;
+  }
+
+  .depoimentos-grid{
+    grid-template-columns:1fr;
+  }
+
+  .detalhe-grid{
+    grid-template-columns:1fr;
+  }
+
+  .livro-detalhe h1{
+    font-size:1.8rem;
+    text-align:center;
+  }
+
+  .autor,
+  .preco-detalhe,
+  .descricao-detalhe{
+    text-align:center;
+  }
+
+  .lista-detalhes li{
+    font-size:0.95rem;
+  }
+
+  .botoes{
+    flex-direction:column;
+  }
+
+  .btn,
+  .btn-secundario{
+    width:100%;
+    text-align:center;
+  }
+
+  .card-img-top{
+    height:250px;
+  }
+}
